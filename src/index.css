@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+	--primary: #000c36;
+	--primary-light: #3b4877;
+	--secondary: #51e08a;
+}
+
+body {
+	background-color: var(--primary);
+	height: 100vh;
+	width: 100vw;
+	color: #fff;
+	font-family: "Roboto Slab", serif;
+}
+
+.carter-one {
+	font-family: "Carter One", system-ui;
+	font-weight: 400;
+	font-style: normal;
+}
