@@ -114,12 +114,3 @@ to understand your preferences and suggest the perfect film for your mood.
 6. **Open your browser**
 
    Navigate to `http://localhost:5173`
-
-```
-## 📊 Badges
-
-![React](https://img.shields.io/badge/React-18.x-blue)
-![OpenAI](https://img.shields.io/badge/OpenAI-GPT--4-green)
-![Supabase](https://img.shields.io/badge/Supabase-PostgreSQL-orange)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-3.x-blue)
-```
